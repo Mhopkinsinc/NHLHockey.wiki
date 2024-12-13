@@ -10,4 +10,3 @@
 | &nbsp;&nbsp;&nbsp;&nbsp;[Planned Tutorials](https://github.com/Mhopkinsinc/NHLHockey/wiki/Tutorial) |
 | Other|
 | &nbsp;&nbsp;&nbsp;&nbsp;[Contributing](https://github.com/Mhopkinsinc/NHLHockey/wiki/Contributing) |
-| &nbsp;&nbsp;&nbsp;&nbsp;[Legal Usage](https://github.com/Mhopkinsinc/NHLHockey/wiki/Usage) |
