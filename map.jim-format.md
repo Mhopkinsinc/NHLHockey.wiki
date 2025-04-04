@@ -44,7 +44,7 @@ The code references several `.map.jim` files used for different graphical elemen
 - `Refs.map.jim` - Referee graphics
 - `BigFont.map.jim` - Large font tileset
 - `SmallFont.map.jim` - Small font tileset
-- `TeamBlocks.map.jim` - Team logos and graphics
+- `TeamBlocks.map.jim` - Team banners
 - `Arrows.map.jim` - UI arrow indicators
 - `Stanley.map.jim` - Stanley Cup graphics
 - `EASN.map.jim` - EA Sports Network graphics
