@@ -8,8 +8,5 @@
 | &nbsp;&nbsp;&nbsp;&nbsp;[*.anim](https://github.com/Mhopkinsinc/NHLHockey/wiki/) |
 | Tutorials|
 | &nbsp;&nbsp;&nbsp;&nbsp;[Planned Tutorials](https://github.com/Mhopkinsinc/NHLHockey/wiki/Tutorial) |
-| Jupyter Notebooks|
-| &nbsp;&nbsp;&nbsp;&nbsp;[map.jim Notebook](https://github.com/Mhopkinsinc/NHLHockey/wiki/Contributing) |
-| &nbsp;&nbsp;&nbsp;&nbsp;[.anim Notebook](https://github.com/Mhopkinsinc/NHLHockey/wiki/Contributing) |
 | Other|
 | &nbsp;&nbsp;&nbsp;&nbsp;[Contributing](https://github.com/Mhopkinsinc/NHLHockey/wiki/Contributing) |
